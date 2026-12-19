@@ -1,0 +1,11 @@
+# KiCad Backups & temporäre Dateien
+*-backups/
+_autosave-*
+*.lck
+*.bak
+fp-info-cache
+*.kicad_prl
+
+# Fertigungsdaten nicht committen (als Release anhängen)
+production/
+gerbers/

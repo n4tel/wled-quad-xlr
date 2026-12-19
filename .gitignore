@@ -9,3 +9,4 @@ fp-info-cache
 # Fertigungsdaten nicht committen (als Release anhängen)
 production/
 gerbers/
+.history/

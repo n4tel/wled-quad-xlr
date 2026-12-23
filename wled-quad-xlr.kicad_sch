@@ -5,7 +5,7 @@
 	(uuid "91412b95-b24b-461d-8ec0-64206f1d9587")
 	(paper "A3")
 	(lib_symbols
-		(symbol "74AHCT125_1"
+		(symbol "74xx:SN74LV4T125"
 			(pin_names
 				(offset 1.016)
 			)
@@ -24,7 +24,7 @@
 					)
 				)
 			)
-			(property "Value" "74AHCT125"
+			(property "Value" "SN74LV4T125"
 				(at 0 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -45,7 +45,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv4t125.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -56,7 +56,7 @@
 					)
 				)
 			)
-			(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
+			(property "Description" "Single Supply Logic Level Translator Quad Buffer with 3-State Outputs"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -77,7 +77,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "buffer 3State"
+			(property "ki_keywords" "3State CMOS shifter translator"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -88,7 +88,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "DIP*W7.62mm* SO14* SSOP?14* TSSOP?14* SOIC*3.9x8.7mm*P1.27mm*"
+			(property "ki_fp_filters" "DIP*W7.62mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -99,7 +99,7 @@
 					)
 				)
 			)
-			(symbol "74AHCT125_1_1_0"
+			(symbol "SN74LV4T125_1_0"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -167,7 +167,7 @@
 					)
 				)
 			)
-			(symbol "74AHCT125_1_2_0"
+			(symbol "SN74LV4T125_2_0"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -235,7 +235,7 @@
 					)
 				)
 			)
-			(symbol "74AHCT125_1_3_0"
+			(symbol "SN74LV4T125_3_0"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -303,7 +303,7 @@
 					)
 				)
 			)
-			(symbol "74AHCT125_1_4_0"
+			(symbol "SN74LV4T125_4_0"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -371,7 +371,7 @@
 					)
 				)
 			)
-			(symbol "74AHCT125_1_5_0"
+			(symbol "SN74LV4T125_5_0"
 				(pin power_in line
 					(at 0 -12.7 90)
 					(length 5.08)
@@ -409,426 +409,7 @@
 					)
 				)
 			)
-			(symbol "74AHCT125_1_5_1"
-				(rectangle
-					(start -5.08 7.62)
-					(end 5.08 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "74xx:74AHCT125"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "74AHCT125"
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "buffer 3State"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm* SO14* SSOP?14* TSSOP?14* SOIC*3.9x8.7mm*P1.27mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "74AHCT125_1_0"
-				(polyline
-					(pts
-						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input inverted
-					(at 0 -6.35 90)
-					(length 4.445)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin tri_state line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "74AHCT125_2_0"
-				(polyline
-					(pts
-						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input inverted
-					(at 0 -6.35 90)
-					(length 4.445)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin tri_state line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "74AHCT125_3_0"
-				(polyline
-					(pts
-						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin tri_state line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input inverted
-					(at 0 -6.35 90)
-					(length 4.445)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "74AHCT125_4_0"
-				(polyline
-					(pts
-						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin tri_state line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input inverted
-					(at 0 -6.35 90)
-					(length 4.445)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "74AHCT125_5_0"
-				(pin power_in line
-					(at 0 -12.7 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 12.7 270)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "74AHCT125_5_1"
+			(symbol "SN74LV4T125_5_1"
 				(rectangle
 					(start -5.08 7.62)
 					(end 5.08 -7.62)
@@ -5368,7 +4949,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xx:74AHCT125")
+		(lib_id "74xx:SN74LV4T125")
 		(at 257.81 161.29 0)
 		(unit 2)
 		(body_style 1)
@@ -5377,7 +4958,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0ba4fda2-e10d-486d-990d-192c6cd3b1ae")
 		(property "Reference" "U3"
 			(at 257.81 152.4 0)
@@ -5389,8 +4969,8 @@
 				)
 			)
 		)
-		(property "Value" "74AHCT125"
-			(at 257.81 154.94 0)
+		(property "Value" "SN74LV4T125"
+			(at 267.208 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5399,7 +4979,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 257.81 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -5410,7 +4990,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv4t125.pdf"
 			(at 257.81 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -5421,7 +5001,7 @@
 				)
 			)
 		)
-		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
+		(property "Description" "Single Supply Logic Level Translator Quad Buffer with 3-State Outputs"
 			(at 257.81 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -6689,7 +6269,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 132.08 91.44 0)
+		(at 132.08 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6700,7 +6280,7 @@
 		(fields_autoplaced yes)
 		(uuid "4c49fec9-5a7b-42ce-bd6d-75183e5f1ea6")
 		(property "Reference" "#FLG02"
-			(at 132.08 89.535 0)
+			(at 132.08 93.345 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6711,13 +6291,14 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 132.08 86.36 0)
+			(at 134.62 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -6766,8 +6347,7 @@
 		)
 	)
 	(symbol
-		(lib_name "74AHCT125_1")
-		(lib_id "74xx:74AHCT125")
+		(lib_id "74xx:SN74LV4T125")
 		(at 257.81 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -6776,7 +6356,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4f00704c-ea52-4729-8197-ba8376e73b1e")
 		(property "Reference" "U3"
 			(at 257.81 134.62 0)
@@ -6788,8 +6367,8 @@
 				)
 			)
 		)
-		(property "Value" "74AHCT125"
-			(at 257.81 137.16 0)
+		(property "Value" "SN74LV4T125"
+			(at 266.7 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6798,7 +6377,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 257.81 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -6809,7 +6388,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv4t125.pdf"
 			(at 257.81 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -6820,7 +6399,7 @@
 				)
 			)
 		)
-		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
+		(property "Description" "Single Supply Logic Level Translator Quad Buffer with 3-State Outputs"
 			(at 257.81 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7041,7 +6620,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xx:74AHCT125")
+		(lib_id "74xx:SN74LV4T125")
 		(at 257.81 196.85 0)
 		(unit 4)
 		(body_style 1)
@@ -7050,7 +6629,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "648e264f-85e3-424e-a6b2-5ead15b15eeb")
 		(property "Reference" "U3"
 			(at 257.81 187.96 0)
@@ -7062,8 +6640,8 @@
 				)
 			)
 		)
-		(property "Value" "74AHCT125"
-			(at 257.81 190.5 0)
+		(property "Value" "SN74LV4T125"
+			(at 267.208 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7072,7 +6650,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 257.81 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -7083,7 +6661,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv4t125.pdf"
 			(at 257.81 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -7094,7 +6672,7 @@
 				)
 			)
 		)
-		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
+		(property "Description" "Single Supply Logic Level Translator Quad Buffer with 3-State Outputs"
 			(at 257.81 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -7332,7 +6910,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xx:74AHCT125")
+		(lib_id "74xx:SN74LV4T125")
 		(at 231.14 124.46 0)
 		(unit 5)
 		(body_style 1)
@@ -7341,7 +6919,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7c7cf436-db71-42a1-91e7-5efbc384bea1")
 		(property "Reference" "U3"
 			(at 237.49 123.1899 0)
@@ -7354,18 +6931,17 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74AHCT125"
-			(at 237.49 125.7299 0)
+		(property "Value" "SN74LV4T125"
+			(at 244.094 126.746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 231.14 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7376,7 +6952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv4t125.pdf"
 			(at 231.14 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7387,7 +6963,7 @@
 				)
 			)
 		)
-		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
+		(property "Description" "Single Supply Logic Level Translator Quad Buffer with 3-State Outputs"
 			(at 231.14 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -8265,7 +7841,8 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 144.78 68.58 90)
+		(at 144.78 68.58 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8273,7 +7850,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9eff6268-8024-4a2a-8269-8c430815dcbc")
 		(property "Reference" "F2"
 			(at 144.78 62.23 90)
@@ -9488,7 +9064,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xx:74AHCT125")
+		(lib_id "74xx:SN74LV4T125")
 		(at 257.81 179.07 0)
 		(unit 3)
 		(body_style 1)
@@ -9497,7 +9073,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f9fd8629-fa19-4183-9872-ab281a4469e6")
 		(property "Reference" "U3"
 			(at 257.81 170.18 0)
@@ -9509,8 +9084,8 @@
 				)
 			)
 		)
-		(property "Value" "74AHCT125"
-			(at 257.81 172.72 0)
+		(property "Value" "SN74LV4T125"
+			(at 267.716 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9519,7 +9094,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 257.81 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -9530,7 +9105,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv4t125.pdf"
 			(at 257.81 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -9541,7 +9116,7 @@
 				)
 			)
 		)
-		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
+		(property "Description" "Single Supply Logic Level Translator Quad Buffer with 3-State Outputs"
 			(at 257.81 179.07 0)
 			(hide yes)
 			(show_name no)

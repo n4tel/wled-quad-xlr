@@ -60,13 +60,13 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.3,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_spoke_width": 1.0
         }
       },
       "diff_pair_dimensions": [
@@ -213,7 +213,9 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.2,
+        0.5
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -245,6 +247,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
@@ -523,11 +529,38 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "name": "Power_Low",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 0.3,
+        "name": "Power_Main",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 3.0,
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 0.3,
+        "name": "Power_Out",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 3.0,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -535,7 +568,32 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Power_Main",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "Power_Main",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Power_Main",
+        "pattern": "/VIN"
+      },
+      {
+        "netclass": "Power_Out",
+        "pattern": "/LED*_12V"
+      },
+      {
+        "netclass": "Power_Low",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power_Low",
+        "pattern": "/+12V_REG"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -702,7 +760,7 @@
         "uuid": "91412b95-b24b-461d-8ec0-64206f1d9587"
       }
     ],
-    "used_designators": "#FLG1-5,#PWR1-25,C1-6,D1-7,F1-10,J1-15,R1-10,SW1-2,U1-4",
+    "used_designators": "#FLG1-5,#PWR1-25,C1-6,D1-7,F1-10,H1-4,J1-15,R1-10,SW1-2,U1-4",
     "variants": []
   },
   "sheets": [

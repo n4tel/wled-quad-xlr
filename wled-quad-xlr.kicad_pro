@@ -601,7 +601,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "wled-quad-xlr.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
